@@ -1,0 +1,8 @@
+{"Time":"2026-12-17T12:40:35.75988375Z","Action":"start","Package":"example.com/m/ok"}
+{"Time":"2026-12-17T12:40:35.76151Z","Action":"run","Package":"example.com/m/ok","Test":"TestOK"}
+{"Time":"2026-12-17T12:40:35.761607958Z","Action":"output","Package":"example.com/m/ok","Test":"TestOK","Output":"=== RUN   TestOK\n","OutputType":"frame"}
+{"Time":"2026-12-17T12:40:35.761657542Z","Action":"output","Package":"example.com/m/ok","Test":"TestOK","Output":"--- PASS: TestOK (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-17T12:40:35.761690708Z","Action":"pass","Package":"example.com/m/ok","Test":"TestOK","Elapsed":0}
+{"Time":"2026-12-17T12:40:35.761753292Z","Action":"output","Package":"example.com/m/ok","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-17T12:40:35.761802542Z","Action":"output","Package":"example.com/m/ok","Output":"ok  \texample.com/m/ok\t0.001s\n"}
+{"Time":"2026-12-17T12:40:35.762149625Z","Action":"pass","Package":"example.com/m/ok","Elapsed":0.002}

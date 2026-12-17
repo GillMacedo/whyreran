@@ -1,0 +1,6 @@
+testcache: example.com/m/ok: test ID 306e6774795a5f644e6b4143685f4c7177463939 => d848880d147c640860bc95905f8f1a1e4205a2c62e3f885bb72bbf44c512f18b
+testcache: example.com/m/ok: test ID d848880d147c640860bc95905f8f1a1e4205a2c62e3f885bb72bbf44c512f18b => input ID 258805cc4170d9be918d4abfd40b941298fe9596b97c5eac665d4a772a98049e => f8c6f9da216541c1cfae591c9edccd22fd8ad9f776607ca3194edc146e97015c
+testcache: example.com/m/failing: test ID 366850613572786531534477766d335f334e4373 => 3ab95eb7c0d012f8514ffccebae54df205c82b06883138f5f95e1c8446575e8c
+testcache: example.com/m/failing: input list not found: cache entry not found: open /tmp/capture/gocache/3a/3ab95eb7c0d012f8514ffccebae54df205c82b06883138f5f95e1c8446575e8c-a: no such file or directory
+testcache: example.com/m/failing: test ID 6b76584f4e36506f62394a5a646c4732627a6b57 => 77452e2c9a6869189986ab192392dd50212f7c08c7b97f06f12290e52423285d
+testcache: example.com/m/failing: input list not found: cache entry not found: open /tmp/capture/gocache/77/77452e2c9a6869189986ab192392dd50212f7c08c7b97f06f12290e52423285d-a: no such file or directory

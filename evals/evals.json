@@ -1,0 +1,29 @@
+[
+  {
+    "skills": ["explaining-go-test-cache-misses"],
+    "query": "Our GitHub Actions job restores the Go cache but go test ./... never shows (cached). Why?",
+    "expected_behavior": [
+      "Explains that test results depend on files and environment variables the tests read, and that a fresh checkout changes file modification times",
+      "Suggests recording two CI runs with whyreran record and uploading the records, or recording locally from two fresh clones at the same path",
+      "Runs whyreran diff on the records when given them and groups packages by cause, without claiming a time saving"
+    ]
+  },
+  {
+    "skills": ["explaining-go-test-cache-misses"],
+    "query": "Here are a.json and b.json from two CI runs. Why did ./internal/render run again?",
+    "expected_behavior": [
+      "Runs whyreran.go diff a.json b.json with the earlier record first",
+      "Names the changed input for that package from the output, such as only modification times changed for its testdata files",
+      "Suggests setting file times from the last commit time before go test, and warns against one fixed time for all files"
+    ]
+  },
+  {
+    "skills": ["explaining-go-test-cache-misses"],
+    "query": "whyreran exited 2 and said tests failed in one package. Does that mean caching is fine?",
+    "expected_behavior": [
+      "Explains that no record was written because failing results are never cached, so nothing was checked",
+      "Suggests fixing the failing package or leaving it out of the go test command, then recording again",
+      "Doesn't present the run as healthy"
+    ]
+  }
+]

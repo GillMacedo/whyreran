@@ -1,0 +1,4 @@
+testcache: example.com/m/ok: test ID 306e6774795a5f644e6b4143685f4c7177463939 => d848880d147c640860bc95905f8f1a1e4205a2c62e3f885bb72bbf44c512f18b
+testcache: example.com/m/ok: test ID d848880d147c640860bc95905f8f1a1e4205a2c62e3f885bb72bbf44c512f18b => input ID 258805cc4170d9be918d4abfd40b941298fe9596b97c5eac665d4a772a98049e => f8c6f9da216541c1cfae591c9edccd22fd8ad9f776607ca3194edc146e97015c
+# example.com/m/broken [example.com/m/broken.test]
+broken/b.go:3:23: cannot use "s" (untyped string constant) as int value in return statement

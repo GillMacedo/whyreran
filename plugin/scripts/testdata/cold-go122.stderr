@@ -1,0 +1,11 @@
+testcache: example.com/m/ok: test ID 306e6774795a5f644e6b4143685f4c7177463939 => d848880d147c640860bc95905f8f1a1e4205a2c62e3f885bb72bbf44c512f18b
+testcache: example.com/m/writes: test ID 7147464b776c374e324357614535466e6f664a4b => b441f0a261258bdc4bb09f3af8ab7b66c8d1f2de0460da500012b7165e81090b
+testcache: example.com/m/writes: input list not found: cache entry not found: open /tmp/capture/gocache/b4/b441f0a261258bdc4bb09f3af8ab7b66c8d1f2de0460da500012b7165e81090b-a: no such file or directory
+testcache: example.com/m/ok: input list not found: cache entry not found: open /tmp/capture/gocache/d8/d848880d147c640860bc95905f8f1a1e4205a2c62e3f885bb72bbf44c512f18b-a: no such file or directory
+testcache: example.com/m/ok: test ID 706f5176597969487645314537354d3259786b36 => 97fe76d8588a8697ca0500a504076949c7fbe106f6dfc668db8c5fa73588a92d
+testcache: example.com/m/ok: input list not found: cache entry not found: open /tmp/capture/gocache/97/97fe76d8588a8697ca0500a504076949c7fbe106f6dfc668db8c5fa73588a92d-a: no such file or directory
+testcache: example.com/m/writes: test ID 3563626f52646f776866305a4c533732354e5068 => 59a1217f477061bed52df211f02e4008ae5d4431c063c025a5dee0d2e99b294d
+testcache: example.com/m/writes: input list not found: cache entry not found: open /tmp/capture/gocache/59/59a1217f477061bed52df211f02e4008ae5d4431c063c025a5dee0d2e99b294d-a: no such file or directory
+testcache: example.com/m/writes: input file /tmp/capture/m/writes/testdata/out.txt: file used as input is too new
+testcache: example.com/m/ok: save test ID d848880d147c640860bc95905f8f1a1e4205a2c62e3f885bb72bbf44c512f18b => input ID 258805cc4170d9be918d4abfd40b941298fe9596b97c5eac665d4a772a98049e => f8c6f9da216541c1cfae591c9edccd22fd8ad9f776607ca3194edc146e97015c
+testcache: example.com/m/ok: save test ID 97fe76d8588a8697ca0500a504076949c7fbe106f6dfc668db8c5fa73588a92d => input ID 258805cc4170d9be918d4abfd40b941298fe9596b97c5eac665d4a772a98049e => ebca3d1cd0805308506c5293d452461d1e9eae3188a995fd4fd0590f5e183384

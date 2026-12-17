@@ -1,0 +1,3780 @@
+{
+ "format": "whyreran-record",
+ "version": 1,
+ "tool": "whyreran 0.1.0",
+ "command": [
+  "go",
+  "test",
+  "./..."
+ ],
+ "dir": "/tmp/real/work-go-internal",
+ "goVersion": "go1.27.4",
+ "goos": "linux",
+ "goarch": "arm64",
+ "start": "2026-12-17T12:49:21.145052132Z",
+ "end": "2026-12-17T12:49:25.996358926Z",
+ "exitCode": 0,
+ "godebugHash": "d58218c325b9d8ae",
+ "testLogs": "read",
+ "packages": [
+  {
+   "importPath": "github.com/rogpeppe/go-internal/cache",
+   "result": "cached",
+   "dir": "/tmp/real/work-go-internal/cache",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "95418df8c7afbae0e82041daa63c5293f5bfb4e54ea8db9e56fa18e10a0e445f",
+     "inputID": "4563162ba5ae9958da2ba2d0afe81c25534989ad385c9b044ec369fbd3823497",
+     "outcome": "found-inputs"
+    }
+   ],
+   "logFrom": "95418df8c7afbae0e82041daa63c5293f5bfb4e54ea8db9e56fa18e10a0e445f",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GODEBUG",
+     "set": true,
+     "valueHash": "d58218c325b9d8ae"
+    }
+   ],
+   "outsideInputs": 21306
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/cmd/testscript",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/cmd/testscript",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "0562f8405e38d863717a73c80ebda0763ef3dd200f6068d21b14b21bd9d99303",
+     "inputID": "6e6bb65f1ae231316cca321d2ff066c28b2b2e4b74096e82863c3c4c633ff06c",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "739a3fa54f2171dd5b2326b685b5634fb1d6578ff566f5c4601eca5aca81a9c8",
+     "inputID": "6e6bb65f1ae231316cca321d2ff066c28b2b2e4b74096e82863c3c4c633ff06c",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "0562f8405e38d863717a73c80ebda0763ef3dd200f6068d21b14b21bd9d99303",
+     "inputID": "c4be6dae10448d439cb8a89d19239d44fb189b4e1932a17438444aa4dee83b7b"
+    },
+    {
+     "testID": "739a3fa54f2171dd5b2326b685b5634fb1d6578ff566f5c4601eca5aca81a9c8",
+     "inputID": "c4be6dae10448d439cb8a89d19239d44fb189b4e1932a17438444aa4dee83b7b"
+    }
+   ],
+   "logFrom": "0562f8405e38d863717a73c80ebda0763ef3dd200f6068d21b14b21bd9d99303",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "PATH",
+     "set": true,
+     "valueHash": "b80b97fda4f98607"
+    },
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    },
+    {
+     "op": "open",
+     "name": "testdata",
+     "rel": "cmd/testscript/testdata",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "continue.txt",
+       "stat": {
+        "exists": true,
+        "size": 361,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "153f87c549faeb130d7d5af739f62285"
+       }
+      },
+      {
+       "name": "env_values.txt",
+       "stat": {
+        "exists": true,
+        "size": 595,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "4dbb01e322be2fa85d3f6f2e3275884c"
+       }
+      },
+      {
+       "name": "env_var_no_go.txt",
+       "stat": {
+        "exists": true,
+        "size": 2253,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "fce4cd84c2a803aa41821e8a856d4077"
+       }
+      },
+      {
+       "name": "env_var_with_go.txt",
+       "stat": {
+        "exists": true,
+        "size": 2753,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "5e68ca5d55f8d76753af1d850d9c156b"
+       }
+      },
+      {
+       "name": "error.txt",
+       "stat": {
+        "exists": true,
+        "size": 253,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "ae859c92ce7615e15a0cf0473ef09b22"
+       }
+      },
+      {
+       "name": "help.txt",
+       "stat": {
+        "exists": true,
+        "size": 118,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "202999ba8c447b6bebdf70f3d84bc532"
+       }
+      },
+      {
+       "name": "multi.txt",
+       "stat": {
+        "exists": true,
+        "size": 315,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "88f9fea844f8eb35be701bcdbf630d19"
+       }
+      },
+      {
+       "name": "nogo.txt",
+       "stat": {
+        "exists": true,
+        "size": 269,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "7415360983238e95618e9ea8d5ae9747"
+       }
+      },
+      {
+       "name": "noproxy.txt",
+       "stat": {
+        "exists": true,
+        "size": 252,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "a1b112c547c0745b689d91db524a7f9f"
+       }
+      },
+      {
+       "name": "simple.txt",
+       "stat": {
+        "exists": true,
+        "size": 935,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "93034caab8c7b156a85a2a52c67c8093"
+       }
+      },
+      {
+       "name": "skip.txt",
+       "stat": {
+        "exists": true,
+        "size": 128,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "91054289de47c34b8c40037c676f943d"
+       }
+      },
+      {
+       "name": "update.txt",
+       "stat": {
+        "exists": true,
+        "size": 1475,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "a56fb769ea4e1965568b4ac0f9f61d2a"
+       }
+      },
+      {
+       "name": "work.txt",
+       "stat": {
+        "exists": true,
+        "size": 655,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "d4c7dd2780f24778bb10db4df80564bc"
+       }
+      }
+     ]
+    },
+    {
+     "op": "getenv",
+     "name": "GOTMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GOCOVERDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GORACE"
+    },
+    {
+     "op": "open",
+     "name": "testdata/continue.txt",
+     "rel": "cmd/testscript/testdata/continue.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/continue.txt",
+     "stat": {
+      "exists": true,
+      "size": 361,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "153f87c549faeb130d7d5af739f62285"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/nogo.txt",
+     "rel": "cmd/testscript/testdata/nogo.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/nogo.txt",
+     "stat": {
+      "exists": true,
+      "size": 269,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "7415360983238e95618e9ea8d5ae9747"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/error.txt",
+     "rel": "cmd/testscript/testdata/error.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/error.txt",
+     "stat": {
+      "exists": true,
+      "size": 253,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "ae859c92ce7615e15a0cf0473ef09b22"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/skip.txt",
+     "rel": "cmd/testscript/testdata/skip.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/skip.txt",
+     "stat": {
+      "exists": true,
+      "size": 128,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "91054289de47c34b8c40037c676f943d"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/env_var_with_go.txt",
+     "rel": "cmd/testscript/testdata/env_var_with_go.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/env_var_with_go.txt",
+     "stat": {
+      "exists": true,
+      "size": 2753,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "5e68ca5d55f8d76753af1d850d9c156b"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/env_var_no_go.txt",
+     "rel": "cmd/testscript/testdata/env_var_no_go.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/env_var_no_go.txt",
+     "stat": {
+      "exists": true,
+      "size": 2253,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "fce4cd84c2a803aa41821e8a856d4077"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/env_values.txt",
+     "rel": "cmd/testscript/testdata/env_values.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/env_values.txt",
+     "stat": {
+      "exists": true,
+      "size": 595,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "4dbb01e322be2fa85d3f6f2e3275884c"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/multi.txt",
+     "rel": "cmd/testscript/testdata/multi.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/multi.txt",
+     "stat": {
+      "exists": true,
+      "size": 315,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "88f9fea844f8eb35be701bcdbf630d19"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/help.txt",
+     "rel": "cmd/testscript/testdata/help.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/help.txt",
+     "stat": {
+      "exists": true,
+      "size": 118,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "202999ba8c447b6bebdf70f3d84bc532"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/simple.txt",
+     "rel": "cmd/testscript/testdata/simple.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/simple.txt",
+     "stat": {
+      "exists": true,
+      "size": 935,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "93034caab8c7b156a85a2a52c67c8093"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/noproxy.txt",
+     "rel": "cmd/testscript/testdata/noproxy.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/noproxy.txt",
+     "stat": {
+      "exists": true,
+      "size": 252,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "a1b112c547c0745b689d91db524a7f9f"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/work.txt",
+     "rel": "cmd/testscript/testdata/work.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/work.txt",
+     "stat": {
+      "exists": true,
+      "size": 655,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "d4c7dd2780f24778bb10db4df80564bc"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/update.txt",
+     "rel": "cmd/testscript/testdata/update.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/testscript/testdata/update.txt",
+     "stat": {
+      "exists": true,
+      "size": 1475,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "a56fb769ea4e1965568b4ac0f9f61d2a"
+     }
+    }
+   ],
+   "outsideInputs": 98
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/cmd/txtar-addmod",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/cmd/txtar-addmod",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "47f90890db5ecd6cbd16d9df65adc62eea41574a175a6ff3b981e8c319a1959f",
+     "inputID": "024408ca310f9678e466806f3a27dfee12049fdbecb33dd3528853b075fd39c1",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "e8a005234465550d05b0cb8ad4e3ab0c34bc8d98b997270de509e36eb527d4e0",
+     "inputID": "024408ca310f9678e466806f3a27dfee12049fdbecb33dd3528853b075fd39c1",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "47f90890db5ecd6cbd16d9df65adc62eea41574a175a6ff3b981e8c319a1959f",
+     "inputID": "602cde160245bce4cc46c5d0f23659740f207c3db6ea58e98b735372ee64b3c7"
+    },
+    {
+     "testID": "e8a005234465550d05b0cb8ad4e3ab0c34bc8d98b997270de509e36eb527d4e0",
+     "inputID": "602cde160245bce4cc46c5d0f23659740f207c3db6ea58e98b735372ee64b3c7"
+    }
+   ],
+   "logFrom": "47f90890db5ecd6cbd16d9df65adc62eea41574a175a6ff3b981e8c319a1959f",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "PATH",
+     "set": true,
+     "valueHash": "b80b97fda4f98607"
+    },
+    {
+     "op": "open",
+     "name": "testdata",
+     "rel": "cmd/txtar-addmod/testdata",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "encode.txt",
+       "stat": {
+        "exists": true,
+        "size": 211,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "ba0e0c11636297719e61b21bbce5f9f9"
+       }
+      },
+      {
+       "name": "mod",
+       "stat": {
+        "exists": true,
+        "size": 4096,
+        "mode": 2147484141,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": true
+       }
+      },
+      {
+       "name": "to_stdout.txt",
+       "stat": {
+        "exists": true,
+        "size": 643,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "687edba217c49eebd16f2786183a5b22"
+       }
+      },
+      {
+       "name": "txtar-addmod-self.txt",
+       "stat": {
+        "exists": true,
+        "size": 397,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "d8db061ad10ac3f3b81a98b8cd642698"
+       }
+      }
+     ]
+    },
+    {
+     "op": "getenv",
+     "name": "GOTMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GOCOVERDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GORACE"
+    },
+    {
+     "op": "open",
+     "name": "testdata/txtar-addmod-self.txt",
+     "rel": "cmd/txtar-addmod/testdata/txtar-addmod-self.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/txtar-addmod-self.txt",
+     "stat": {
+      "exists": true,
+      "size": 397,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "d8db061ad10ac3f3b81a98b8cd642698"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/to_stdout.txt",
+     "rel": "cmd/txtar-addmod/testdata/to_stdout.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/to_stdout.txt",
+     "stat": {
+      "exists": true,
+      "size": 643,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "687edba217c49eebd16f2786183a5b22"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/encode.txt",
+     "rel": "cmd/txtar-addmod/testdata/encode.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/encode.txt",
+     "stat": {
+      "exists": true,
+      "size": 211,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "ba0e0c11636297719e61b21bbce5f9f9"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/github.com_gobin-testrepos_simple-main_v1.0.0.txtar",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_gobin-testrepos_simple-main_v1.0.0.txtar",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_gobin-testrepos_simple-main_v1.0.0.txtar",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/github.com_gobin-testrepos_simple-main_v1.0.0.txt",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_gobin-testrepos_simple-main_v1.0.0.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_gobin-testrepos_simple-main_v1.0.0.txt",
+     "stat": {
+      "exists": true,
+      "size": 451,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "24cb9fa8f1fc73addb88325207e00ec5"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/github.com_shurcoo!l_v0.0.0-20171119174359-809beceb2371.txtar",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_v0.0.0-20171119174359-809beceb2371.txtar",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_v0.0.0-20171119174359-809beceb2371.txtar",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/github.com_shurcoo!l_v0.0.0-20171119174359-809beceb2371.txt",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_v0.0.0-20171119174359-809beceb2371.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_v0.0.0-20171119174359-809beceb2371.txt",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "stat",
+     "name": "testdata/mod/github.com_shurcoo!l_v0.0.0-20171119174359-809beceb2371",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_v0.0.0-20171119174359-809beceb2371",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_v0.0.0-20171119174359-809beceb2371",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/github.com_v0.0.0-20171119174359-809beceb2371.txtar",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_v0.0.0-20171119174359-809beceb2371.txtar",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_v0.0.0-20171119174359-809beceb2371.txtar",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/github.com_v0.0.0-20171119174359-809beceb2371.txt",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_v0.0.0-20171119174359-809beceb2371.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_v0.0.0-20171119174359-809beceb2371.txt",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "stat",
+     "name": "testdata/mod/github.com_v0.0.0-20171119174359-809beceb2371",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_v0.0.0-20171119174359-809beceb2371",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_v0.0.0-20171119174359-809beceb2371",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/github.com_shurcoo!l_httpfs_v0.0.0-20171119174359-809beceb2371.txtar",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_httpfs_v0.0.0-20171119174359-809beceb2371.txtar",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_httpfs_v0.0.0-20171119174359-809beceb2371.txtar",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/github.com_shurcoo!l_httpfs_v0.0.0-20171119174359-809beceb2371.txt",
+     "rel": "cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_httpfs_v0.0.0-20171119174359-809beceb2371.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-addmod/testdata/mod/github.com_shurcoo!l_httpfs_v0.0.0-20171119174359-809beceb2371.txt",
+     "stat": {
+      "exists": true,
+      "size": 206,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "0efa741a0a46c51f1ef4b10fa24e707d"
+     }
+    }
+   ],
+   "outsideInputs": 68
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/cmd/txtar-c",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/cmd/txtar-c",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "36a6e8a0b8da0674c75f86efc641099a70fa394d5e00b0ed6edabf2b0118ea0e",
+     "inputID": "e6b34692987caf3e741c9e36f4abd69f80c54b75b225433918de82279e39c069",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "27083af8c0746bc46a40127d2a3f3431282aaf3ca3e31eab86aa1032d89e74ad",
+     "inputID": "e6b34692987caf3e741c9e36f4abd69f80c54b75b225433918de82279e39c069",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "36a6e8a0b8da0674c75f86efc641099a70fa394d5e00b0ed6edabf2b0118ea0e",
+     "inputID": "a932ab8708f5e902a676d8551d5764bc0449039cdbec63fa160afb7b2ad5428c"
+    },
+    {
+     "testID": "27083af8c0746bc46a40127d2a3f3431282aaf3ca3e31eab86aa1032d89e74ad",
+     "inputID": "a932ab8708f5e902a676d8551d5764bc0449039cdbec63fa160afb7b2ad5428c"
+    }
+   ],
+   "logFrom": "36a6e8a0b8da0674c75f86efc641099a70fa394d5e00b0ed6edabf2b0118ea0e",
+   "inputs": [
+    {
+     "op": "open",
+     "name": "testdata",
+     "rel": "cmd/txtar-c/testdata",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-c/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "all.txt",
+       "stat": {
+        "exists": true,
+        "size": 777,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "620b221f31281ed461895c4b485f915e"
+       }
+      },
+      {
+       "name": "needquote.txt",
+       "stat": {
+        "exists": true,
+        "size": 228,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.112897006Z",
+        "isDir": false,
+        "contentHash": "dfc7d6869d510340e3c5385d09731da5"
+       }
+      },
+      {
+       "name": "quote.txt",
+       "stat": {
+        "exists": true,
+        "size": 197,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "2cd787d70131cd84251651db9d1fd5ed"
+       }
+      },
+      {
+       "name": "txtar-savedir-self.txt",
+       "stat": {
+        "exists": true,
+        "size": 406,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "6289ccfc93cc84e76be9bc5821ec20d4"
+       }
+      }
+     ]
+    },
+    {
+     "op": "getenv",
+     "name": "GOTMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "PATH",
+     "set": true,
+     "valueHash": "b80b97fda4f98607"
+    },
+    {
+     "op": "getenv",
+     "name": "GOCOVERDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GORACE"
+    },
+    {
+     "op": "open",
+     "name": "testdata/all.txt",
+     "rel": "cmd/txtar-c/testdata/all.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-c/testdata/all.txt",
+     "stat": {
+      "exists": true,
+      "size": 777,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "620b221f31281ed461895c4b485f915e"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/quote.txt",
+     "rel": "cmd/txtar-c/testdata/quote.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-c/testdata/quote.txt",
+     "stat": {
+      "exists": true,
+      "size": 197,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "2cd787d70131cd84251651db9d1fd5ed"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/needquote.txt",
+     "rel": "cmd/txtar-c/testdata/needquote.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-c/testdata/needquote.txt",
+     "stat": {
+      "exists": true,
+      "size": 228,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.112897006Z",
+      "isDir": false,
+      "contentHash": "dfc7d6869d510340e3c5385d09731da5"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/txtar-savedir-self.txt",
+     "rel": "cmd/txtar-c/testdata/txtar-savedir-self.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-c/testdata/txtar-savedir-self.txt",
+     "stat": {
+      "exists": true,
+      "size": 406,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "6289ccfc93cc84e76be9bc5821ec20d4"
+     }
+    }
+   ],
+   "outsideInputs": 48
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/cmd/txtar-goproxy",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/cmd/txtar-x",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/cmd/txtar-x",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "bcd00d393903b6cd530242b9e50580e5211aff3691a0d65b463eaeea7163a992",
+     "inputID": "845ed2eb7c8a5ef7cf365a624b2481aeacc7956e114ea712a82a79bbaadb8556",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "55ad2c6459abf2b899e36bcccb225c7ff21b6cdd3eb12fe998149724f78f2dd8",
+     "inputID": "845ed2eb7c8a5ef7cf365a624b2481aeacc7956e114ea712a82a79bbaadb8556",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "bcd00d393903b6cd530242b9e50580e5211aff3691a0d65b463eaeea7163a992",
+     "inputID": "a58efcba0e6d915aff888a6a53d946631a923d449826584c9d7d8a5a1330e69e"
+    },
+    {
+     "testID": "55ad2c6459abf2b899e36bcccb225c7ff21b6cdd3eb12fe998149724f78f2dd8",
+     "inputID": "a58efcba0e6d915aff888a6a53d946631a923d449826584c9d7d8a5a1330e69e"
+    }
+   ],
+   "logFrom": "bcd00d393903b6cd530242b9e50580e5211aff3691a0d65b463eaeea7163a992",
+   "inputs": [
+    {
+     "op": "open",
+     "name": "testdata",
+     "rel": "cmd/txtar-x/testdata",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-x/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "extract-dir.txt",
+       "stat": {
+        "exists": true,
+        "size": 215,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "30f2478c1f9f33c6b63a743e5fa5f7d0"
+       }
+      },
+      {
+       "name": "extract-out-of-bounds.txt",
+       "stat": {
+        "exists": true,
+        "size": 238,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "24f5b8b87c9c66ae9484fcd0e7db1714"
+       }
+      },
+      {
+       "name": "extract-stdin.txt",
+       "stat": {
+        "exists": true,
+        "size": 206,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "090dc2b80ed894e8841bf318221047af"
+       }
+      },
+      {
+       "name": "extract.txt",
+       "stat": {
+        "exists": true,
+        "size": 200,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "c64d9b8eb914b8aaa531453480d6acd2"
+       }
+      }
+     ]
+    },
+    {
+     "op": "getenv",
+     "name": "GOTMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "PATH",
+     "set": true,
+     "valueHash": "b80b97fda4f98607"
+    },
+    {
+     "op": "getenv",
+     "name": "GOCOVERDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GORACE"
+    },
+    {
+     "op": "open",
+     "name": "testdata/extract-dir.txt",
+     "rel": "cmd/txtar-x/testdata/extract-dir.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-x/testdata/extract-dir.txt",
+     "stat": {
+      "exists": true,
+      "size": 215,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "30f2478c1f9f33c6b63a743e5fa5f7d0"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/extract-stdin.txt",
+     "rel": "cmd/txtar-x/testdata/extract-stdin.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-x/testdata/extract-stdin.txt",
+     "stat": {
+      "exists": true,
+      "size": 206,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "090dc2b80ed894e8841bf318221047af"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/extract.txt",
+     "rel": "cmd/txtar-x/testdata/extract.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-x/testdata/extract.txt",
+     "stat": {
+      "exists": true,
+      "size": 200,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "c64d9b8eb914b8aaa531453480d6acd2"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/extract-out-of-bounds.txt",
+     "rel": "cmd/txtar-x/testdata/extract-out-of-bounds.txt",
+     "abs": "/tmp/real/work-go-internal/cmd/txtar-x/testdata/extract-out-of-bounds.txt",
+     "stat": {
+      "exists": true,
+      "size": 238,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "24f5b8b87c9c66ae9484fcd0e7db1714"
+     }
+    }
+   ],
+   "outsideInputs": 64
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/diff",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/diff",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "060e686411cb1659a6abb29f5c003ca75412e2ebab34316330ffbc28038aa9cd",
+     "inputID": "f29a65b3811ef5e0fc4a8ec69afc061185a7b012bfe13ecdddfe5951f93ea411",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "c8e58dede30e3c21ca8b7ad8172843f2ec7b8808173056c45f637add80513d9f",
+     "inputID": "f29a65b3811ef5e0fc4a8ec69afc061185a7b012bfe13ecdddfe5951f93ea411",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "060e686411cb1659a6abb29f5c003ca75412e2ebab34316330ffbc28038aa9cd",
+     "inputID": "f29a65b3811ef5e0fc4a8ec69afc061185a7b012bfe13ecdddfe5951f93ea411"
+    },
+    {
+     "testID": "c8e58dede30e3c21ca8b7ad8172843f2ec7b8808173056c45f637add80513d9f",
+     "inputID": "f29a65b3811ef5e0fc4a8ec69afc061185a7b012bfe13ecdddfe5951f93ea411"
+    }
+   ],
+   "logFrom": "060e686411cb1659a6abb29f5c003ca75412e2ebab34316330ffbc28038aa9cd",
+   "inputs": [
+    {
+     "op": "stat",
+     "name": "testdata",
+     "rel": "diff/testdata",
+     "abs": "/tmp/real/work-go-internal/diff/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": true
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata",
+     "rel": "diff/testdata",
+     "abs": "/tmp/real/work-go-internal/diff/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "allnew.txt",
+       "stat": {
+        "exists": true,
+        "size": 91,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "bdb430a0aa88d7bb8cfb5397beeffff0"
+       }
+      },
+      {
+       "name": "allold.txt",
+       "stat": {
+        "exists": true,
+        "size": 91,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "1b485364256f8715e1e0f2dab9833b6f"
+       }
+      },
+      {
+       "name": "basic.txt",
+       "stat": {
+        "exists": true,
+        "size": 266,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "1324e0ec19ab2363d01fc8362c2a4f60"
+       }
+      },
+      {
+       "name": "dups.txt",
+       "stat": {
+        "exists": true,
+        "size": 141,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "4dd9ea7ca8ce6eb32f85319cc1591267"
+       }
+      },
+      {
+       "name": "end.txt",
+       "stat": {
+        "exists": true,
+        "size": 178,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "338e6d44c6c96ebf04fa1f37895691b6"
+       }
+      },
+      {
+       "name": "eof.txt",
+       "stat": {
+        "exists": true,
+        "size": 47,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "d9a57320dc7a893fc0cf1178fbc7108c"
+       }
+      },
+      {
+       "name": "eof1.txt",
+       "stat": {
+        "exists": true,
+        "size": 130,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "ecb88e2b77e38620696ad3a2d92ca1a4"
+       }
+      },
+      {
+       "name": "eof2.txt",
+       "stat": {
+        "exists": true,
+        "size": 130,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "f7d08a26cb57aead04edb306c00a19cb"
+       }
+      },
+      {
+       "name": "long.txt",
+       "stat": {
+        "exists": true,
+        "size": 253,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "87d5ca35d3413a0aead2e465bbb5b9c8"
+       }
+      },
+      {
+       "name": "same.txt",
+       "stat": {
+        "exists": true,
+        "size": 55,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "6556dce837f60c0017833d57cb977b4c"
+       }
+      },
+      {
+       "name": "start.txt",
+       "stat": {
+        "exists": true,
+        "size": 142,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "f1b899d439f52082c3749f8a5197a8d5"
+       }
+      },
+      {
+       "name": "triv.txt",
+       "stat": {
+        "exists": true,
+        "size": 356,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.113897006Z",
+        "isDir": false,
+        "contentHash": "5df24c97264f5be03187f8cf293b80fa"
+       }
+      }
+     ]
+    },
+    {
+     "op": "open",
+     "name": "testdata/allnew.txt",
+     "rel": "diff/testdata/allnew.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/allnew.txt",
+     "stat": {
+      "exists": true,
+      "size": 91,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "bdb430a0aa88d7bb8cfb5397beeffff0"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/allold.txt",
+     "rel": "diff/testdata/allold.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/allold.txt",
+     "stat": {
+      "exists": true,
+      "size": 91,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "1b485364256f8715e1e0f2dab9833b6f"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/basic.txt",
+     "rel": "diff/testdata/basic.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/basic.txt",
+     "stat": {
+      "exists": true,
+      "size": 266,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "1324e0ec19ab2363d01fc8362c2a4f60"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/dups.txt",
+     "rel": "diff/testdata/dups.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/dups.txt",
+     "stat": {
+      "exists": true,
+      "size": 141,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "4dd9ea7ca8ce6eb32f85319cc1591267"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/end.txt",
+     "rel": "diff/testdata/end.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/end.txt",
+     "stat": {
+      "exists": true,
+      "size": 178,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "338e6d44c6c96ebf04fa1f37895691b6"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/eof.txt",
+     "rel": "diff/testdata/eof.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/eof.txt",
+     "stat": {
+      "exists": true,
+      "size": 47,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "d9a57320dc7a893fc0cf1178fbc7108c"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/eof1.txt",
+     "rel": "diff/testdata/eof1.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/eof1.txt",
+     "stat": {
+      "exists": true,
+      "size": 130,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "ecb88e2b77e38620696ad3a2d92ca1a4"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/eof2.txt",
+     "rel": "diff/testdata/eof2.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/eof2.txt",
+     "stat": {
+      "exists": true,
+      "size": 130,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "f7d08a26cb57aead04edb306c00a19cb"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/long.txt",
+     "rel": "diff/testdata/long.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/long.txt",
+     "stat": {
+      "exists": true,
+      "size": 253,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "87d5ca35d3413a0aead2e465bbb5b9c8"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/same.txt",
+     "rel": "diff/testdata/same.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/same.txt",
+     "stat": {
+      "exists": true,
+      "size": 55,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "6556dce837f60c0017833d57cb977b4c"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/start.txt",
+     "rel": "diff/testdata/start.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/start.txt",
+     "stat": {
+      "exists": true,
+      "size": 142,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "f1b899d439f52082c3749f8a5197a8d5"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/triv.txt",
+     "rel": "diff/testdata/triv.txt",
+     "abs": "/tmp/real/work-go-internal/diff/testdata/triv.txt",
+     "stat": {
+      "exists": true,
+      "size": 356,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.113897006Z",
+      "isDir": false,
+      "contentHash": "5df24c97264f5be03187f8cf293b80fa"
+     }
+    }
+   ]
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/dirhash",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/fmtsort",
+   "result": "cached",
+   "dir": "/tmp/real/work-go-internal/fmtsort",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "dbf04f09139485c7797a6d976dbd1d16bb2240f497f210aeb3021a5372b89661",
+     "inputID": "6080eb8f141b5cd02bb423b454bb87dc5628a393e45ed7456d41895390177a36",
+     "outcome": "found-inputs"
+    }
+   ],
+   "logFrom": "dbf04f09139485c7797a6d976dbd1d16bb2240f497f210aeb3021a5372b89661"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/goproxytest",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/goproxytest",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "50cacc35c4b3fd3771a3758f95786077906912394051a26c441a2cbca3dd918b",
+     "inputID": "14a30afd15fba81be427822ebcbbc5e5ba6cef0363088b69afdf9f33c9d3a9b1",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "a5b6082b4b38d04dc59baa60c158b37ac295df50c2b4cc4478656a01843d8ac7",
+     "inputID": "14a30afd15fba81be427822ebcbbc5e5ba6cef0363088b69afdf9f33c9d3a9b1",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "50cacc35c4b3fd3771a3758f95786077906912394051a26c441a2cbca3dd918b",
+     "inputID": "14a30afd15fba81be427822ebcbbc5e5ba6cef0363088b69afdf9f33c9d3a9b1"
+    },
+    {
+     "testID": "a5b6082b4b38d04dc59baa60c158b37ac295df50c2b4cc4478656a01843d8ac7",
+     "inputID": "14a30afd15fba81be427822ebcbbc5e5ba6cef0363088b69afdf9f33c9d3a9b1"
+    }
+   ],
+   "logFrom": "50cacc35c4b3fd3771a3758f95786077906912394051a26c441a2cbca3dd918b",
+   "inputs": [
+    {
+     "op": "open",
+     "name": "testdata/mod",
+     "rel": "goproxytest/testdata/mod",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "fruit.com_v1.0.0.txt",
+       "stat": {
+        "exists": true,
+        "size": 88,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "2b67f02fa52c50086cd588a5e5a55a9e"
+       }
+      },
+      {
+       "name": "fruit.com_v1.1.0",
+       "stat": {
+        "exists": true,
+        "size": 4096,
+        "mode": 2147484141,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": true
+       }
+      },
+      {
+       "name": "fruit.com_v1.2.0-beta.1.txt",
+       "stat": {
+        "exists": true,
+        "size": 187,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "431a3ccb3ac4091725fee681efccbe27"
+       }
+      },
+      {
+       "name": "prerelease.example_v0.1.0-alpha.1.txt",
+       "stat": {
+        "exists": true,
+        "size": 61,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "371a9cc781af0be2c9875af9d1eb6fc6"
+       }
+      },
+      {
+       "name": "prerelease.example_v0.2.0-rc.1.txt",
+       "stat": {
+        "exists": true,
+        "size": 168,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "e23caa5b4c76a1491012e179614f9f0c"
+       }
+      }
+     ]
+    },
+    {
+     "op": "getenv",
+     "name": "LOCALDOMAIN"
+    },
+    {
+     "op": "getenv",
+     "name": "RES_OPTIONS"
+    },
+    {
+     "op": "getenv",
+     "name": "HOSTALIASES"
+    },
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "PATH",
+     "set": true,
+     "valueHash": "b80b97fda4f98607"
+    },
+    {
+     "op": "open",
+     "name": "testdata",
+     "rel": "goproxytest/testdata",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "list.txt",
+       "stat": {
+        "exists": true,
+        "size": 481,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "941b7e91f09c8867ac9b71b03c23385b"
+       }
+      },
+      {
+       "name": "mod",
+       "stat": {
+        "exists": true,
+        "size": 4096,
+        "mode": 2147484141,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": true
+       }
+      },
+      {
+       "name": "setup",
+       "stat": {
+        "exists": true,
+        "size": 4096,
+        "mode": 2147484141,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": true
+       }
+      }
+     ]
+    },
+    {
+     "op": "getenv",
+     "name": "GOTMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GOCOVERDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GORACE"
+    },
+    {
+     "op": "open",
+     "name": "testdata/list.txt",
+     "rel": "goproxytest/testdata/list.txt",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/list.txt",
+     "stat": {
+      "exists": true,
+      "size": 481,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "941b7e91f09c8867ac9b71b03c23385b"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/fruit.com_v1.1.0.txtar",
+     "rel": "goproxytest/testdata/mod/fruit.com_v1.1.0.txtar",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/fruit.com_v1.1.0.txtar",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/fruit.com_v1.1.0.txt",
+     "rel": "goproxytest/testdata/mod/fruit.com_v1.1.0.txt",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/fruit.com_v1.1.0.txt",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "stat",
+     "name": "testdata/mod/fruit.com_v1.1.0",
+     "rel": "goproxytest/testdata/mod/fruit.com_v1.1.0",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/fruit.com_v1.1.0",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": true
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/fruit.com_v1.1.0",
+     "rel": "goproxytest/testdata/mod/fruit.com_v1.1.0",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/fruit.com_v1.1.0",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "fruit",
+       "stat": {
+        "exists": true,
+        "size": 4096,
+        "mode": 2147484141,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": true
+       }
+      },
+      {
+       "name": "go.mod",
+       "stat": {
+        "exists": true,
+        "size": 17,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "2084cb0509fe0a2f92f7ef2ec0518113"
+       }
+      }
+     ]
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/fruit.com_v1.1.0/fruit",
+     "rel": "goproxytest/testdata/mod/fruit.com_v1.1.0/fruit",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/fruit.com_v1.1.0/fruit",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "main.go",
+       "stat": {
+        "exists": true,
+        "size": 36,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "f16227ce4c16337431ca9754003f3bc6"
+       }
+      }
+     ]
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/fruit.com_v1.1.0/fruit/main.go",
+     "rel": "goproxytest/testdata/mod/fruit.com_v1.1.0/fruit/main.go",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/fruit.com_v1.1.0/fruit/main.go",
+     "stat": {
+      "exists": true,
+      "size": 36,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "f16227ce4c16337431ca9754003f3bc6"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/fruit.com_v1.1.0/go.mod",
+     "rel": "goproxytest/testdata/mod/fruit.com_v1.1.0/go.mod",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/fruit.com_v1.1.0/go.mod",
+     "stat": {
+      "exists": true,
+      "size": 17,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "2084cb0509fe0a2f92f7ef2ec0518113"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/fruit.com_v1.0.0.txtar",
+     "rel": "goproxytest/testdata/mod/fruit.com_v1.0.0.txtar",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/fruit.com_v1.0.0.txtar",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/fruit.com_v1.0.0.txt",
+     "rel": "goproxytest/testdata/mod/fruit.com_v1.0.0.txt",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/fruit.com_v1.0.0.txt",
+     "stat": {
+      "exists": true,
+      "size": 88,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "2b67f02fa52c50086cd588a5e5a55a9e"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/setup/with_proxy.txt",
+     "rel": "goproxytest/testdata/setup/with_proxy.txt",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/setup/with_proxy.txt",
+     "stat": {
+      "exists": true,
+      "size": 405,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "2696a255f8c4ebf67cfa90a2164dab13"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/setup/no_proxy.txt",
+     "rel": "goproxytest/testdata/setup/no_proxy.txt",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/setup/no_proxy.txt",
+     "stat": {
+      "exists": true,
+      "size": 152,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "5c97d5f8b319c484830febd11b273135"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/setup/chained.txt",
+     "rel": "goproxytest/testdata/setup/chained.txt",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/setup/chained.txt",
+     "stat": {
+      "exists": true,
+      "size": 495,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "9b85509ff5754ce866e3e4594f152173"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/setup/overlay.txt",
+     "rel": "goproxytest/testdata/setup/overlay.txt",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/setup/overlay.txt",
+     "stat": {
+      "exists": true,
+      "size": 733,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "858bfe70e9246dbf398b8eeb08280aca"
+     }
+    },
+    {
+     "op": "getenv",
+     "name": "HTTP_PROXY"
+    },
+    {
+     "op": "getenv",
+     "name": "http_proxy"
+    },
+    {
+     "op": "getenv",
+     "name": "HTTPS_PROXY"
+    },
+    {
+     "op": "getenv",
+     "name": "https_proxy"
+    },
+    {
+     "op": "getenv",
+     "name": "NO_PROXY"
+    },
+    {
+     "op": "getenv",
+     "name": "no_proxy"
+    },
+    {
+     "op": "getenv",
+     "name": "REQUEST_METHOD"
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/prerelease.example_v0.2.0-rc.1.txtar",
+     "rel": "goproxytest/testdata/mod/prerelease.example_v0.2.0-rc.1.txtar",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/prerelease.example_v0.2.0-rc.1.txtar",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/mod/prerelease.example_v0.2.0-rc.1.txt",
+     "rel": "goproxytest/testdata/mod/prerelease.example_v0.2.0-rc.1.txt",
+     "abs": "/tmp/real/work-go-internal/goproxytest/testdata/mod/prerelease.example_v0.2.0-rc.1.txt",
+     "stat": {
+      "exists": true,
+      "size": 168,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "e23caa5b4c76a1491012e179614f9f0c"
+     }
+    }
+   ],
+   "outsideInputs": 814
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/gotooltest",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/gotooltest",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "a055c11f975229f994b3a7ca89780415ff1db90f5f33b5f612254524056da42b",
+     "inputID": "8c68f6ae553c2caa4d2c36a11525e38a011ec3ee627d51ab9604c26ccc572215",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "e94c6423c0faadbd9f46ac011118167263128b4003e7d6109572cd1ec9fbd202",
+     "inputID": "8c68f6ae553c2caa4d2c36a11525e38a011ec3ee627d51ab9604c26ccc572215",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "a055c11f975229f994b3a7ca89780415ff1db90f5f33b5f612254524056da42b",
+     "inputID": "2d6f430705f3ab46ac775967778c65671e14c766a3873a1f5ee9ba08ac5ee62d"
+    },
+    {
+     "testID": "e94c6423c0faadbd9f46ac011118167263128b4003e7d6109572cd1ec9fbd202",
+     "inputID": "2d6f430705f3ab46ac775967778c65671e14c766a3873a1f5ee9ba08ac5ee62d"
+    }
+   ],
+   "logFrom": "a055c11f975229f994b3a7ca89780415ff1db90f5f33b5f612254524056da42b",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "GOTMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "PWD",
+     "set": true,
+     "valueHash": "b8adbf4abfb70c13"
+    },
+    {
+     "op": "chdir",
+     "name": "/tmp/TestInitGoEnv146084382/001",
+     "abs": "/tmp/TestInitGoEnv146084382/001",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    },
+    {
+     "op": "getenv",
+     "name": "PATH",
+     "set": true,
+     "valueHash": "b80b97fda4f98607"
+    },
+    {
+     "op": "chdir",
+     "name": "/tmp/real/work-go-internal/gotooltest",
+     "rel": "gotooltest",
+     "abs": "/tmp/real/work-go-internal/gotooltest",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": true
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata",
+     "rel": "gotooltest/testdata",
+     "abs": "/tmp/real/work-go-internal/gotooltest/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "cover.txt",
+       "stat": {
+        "exists": true,
+        "size": 1798,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "d845385675dd2227f9096fe5a6264150"
+       }
+      },
+      {
+       "name": "env.txt",
+       "stat": {
+        "exists": true,
+        "size": 164,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "f32fa98ba75a1f70087492d3748ff2ef"
+       }
+      },
+      {
+       "name": "version.txt",
+       "stat": {
+        "exists": true,
+        "size": 139,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.114897006Z",
+        "isDir": false,
+        "contentHash": "de582b96ce13e5b6ba04e5e146a0daa5"
+       }
+      }
+     ]
+    },
+    {
+     "op": "getenv",
+     "name": "GOCOVERDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GORACE"
+    },
+    {
+     "op": "open",
+     "name": "testdata/version.txt",
+     "rel": "gotooltest/testdata/version.txt",
+     "abs": "/tmp/real/work-go-internal/gotooltest/testdata/version.txt",
+     "stat": {
+      "exists": true,
+      "size": 139,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "de582b96ce13e5b6ba04e5e146a0daa5"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/cover.txt",
+     "rel": "gotooltest/testdata/cover.txt",
+     "abs": "/tmp/real/work-go-internal/gotooltest/testdata/cover.txt",
+     "stat": {
+      "exists": true,
+      "size": 1798,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "d845385675dd2227f9096fe5a6264150"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/env.txt",
+     "rel": "gotooltest/testdata/env.txt",
+     "abs": "/tmp/real/work-go-internal/gotooltest/testdata/env.txt",
+     "stat": {
+      "exists": true,
+      "size": 164,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.114897006Z",
+      "isDir": false,
+      "contentHash": "f32fa98ba75a1f70087492d3748ff2ef"
+     }
+    }
+   ],
+   "outsideInputs": 720
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/imports",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/imports",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "095429c0ccfa0af41d8fafe8eb800f6749a58d74d9e7c8193916a80dcb6d2140",
+     "inputID": "0af1fc7c7375ed4d4c0dc62719deaab5230951e41e927e841ac29a841befb819",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "2d4e931994517572b02ebe288a0e63f251c11ead87c80be960397b6212edf842",
+     "inputID": "0af1fc7c7375ed4d4c0dc62719deaab5230951e41e927e841ac29a841befb819",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "095429c0ccfa0af41d8fafe8eb800f6749a58d74d9e7c8193916a80dcb6d2140",
+     "inputID": "0af1fc7c7375ed4d4c0dc62719deaab5230951e41e927e841ac29a841befb819"
+    },
+    {
+     "testID": "2d4e931994517572b02ebe288a0e63f251c11ead87c80be960397b6212edf842",
+     "inputID": "0af1fc7c7375ed4d4c0dc62719deaab5230951e41e927e841ac29a841befb819"
+    }
+   ],
+   "logFrom": "095429c0ccfa0af41d8fafe8eb800f6749a58d74d9e7c8193916a80dcb6d2140",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "GO_GCFLAGS"
+    },
+    {
+     "op": "open",
+     "name": "testdata/import1",
+     "rel": "imports/testdata/import1",
+     "abs": "/tmp/real/work-go-internal/imports/testdata/import1",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "x.go",
+       "stat": {
+        "exists": true,
+        "size": 28,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.115897006Z",
+        "isDir": false,
+        "contentHash": "9c202c88abeb4ff33a4d0602c73451c1"
+       }
+      },
+      {
+       "name": "x1.go",
+       "stat": {
+        "exists": true,
+        "size": 134,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.115897006Z",
+        "isDir": false,
+        "contentHash": "782bbc82fe2c026e90cfbe8968bc3594"
+       }
+      },
+      {
+       "name": "x_darwin.go",
+       "stat": {
+        "exists": true,
+        "size": 31,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.115897006Z",
+        "isDir": false,
+        "contentHash": "4f1669e61e8e5a0235645b6daaf15063"
+       }
+      },
+      {
+       "name": "x_windows.go",
+       "stat": {
+        "exists": true,
+        "size": 28,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.115897006Z",
+        "isDir": false,
+        "contentHash": "21c447c7b79b9be46f351c0fe68fda87"
+       }
+      }
+     ]
+    },
+    {
+     "op": "open",
+     "name": "testdata/import1/x.go",
+     "rel": "imports/testdata/import1/x.go",
+     "abs": "/tmp/real/work-go-internal/imports/testdata/import1/x.go",
+     "stat": {
+      "exists": true,
+      "size": 28,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": false,
+      "contentHash": "9c202c88abeb4ff33a4d0602c73451c1"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/import1/x1.go",
+     "rel": "imports/testdata/import1/x1.go",
+     "abs": "/tmp/real/work-go-internal/imports/testdata/import1/x1.go",
+     "stat": {
+      "exists": true,
+      "size": 134,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": false,
+      "contentHash": "782bbc82fe2c026e90cfbe8968bc3594"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/import1/x_darwin.go",
+     "rel": "imports/testdata/import1/x_darwin.go",
+     "abs": "/tmp/real/work-go-internal/imports/testdata/import1/x_darwin.go",
+     "stat": {
+      "exists": true,
+      "size": 31,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": false,
+      "contentHash": "4f1669e61e8e5a0235645b6daaf15063"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/import1/x_windows.go",
+     "rel": "imports/testdata/import1/x_windows.go",
+     "abs": "/tmp/real/work-go-internal/imports/testdata/import1/x_windows.go",
+     "stat": {
+      "exists": true,
+      "size": 28,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": false,
+      "contentHash": "21c447c7b79b9be46f351c0fe68fda87"
+     }
+    }
+   ],
+   "outsideInputs": 40
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/internal/goenv",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/internal/misspell",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/internal/misspell",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "f313c01b04bc47b705b3c08dc03cafab4de40a7833369ed41182b682317980f7",
+     "inputID": "d42fde892bcf3ee3e8505cf80717cc4e40a23804aa0ff2cfb6ad7e1d376d4f8e",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "1ad4678d2a964c5fc9acfb6aa0d737c4891eed088948ac02b4e0111cac0609a5",
+     "inputID": "d42fde892bcf3ee3e8505cf80717cc4e40a23804aa0ff2cfb6ad7e1d376d4f8e",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "f313c01b04bc47b705b3c08dc03cafab4de40a7833369ed41182b682317980f7",
+     "inputID": "d42fde892bcf3ee3e8505cf80717cc4e40a23804aa0ff2cfb6ad7e1d376d4f8e"
+    },
+    {
+     "testID": "1ad4678d2a964c5fc9acfb6aa0d737c4891eed088948ac02b4e0111cac0609a5",
+     "inputID": "d42fde892bcf3ee3e8505cf80717cc4e40a23804aa0ff2cfb6ad7e1d376d4f8e"
+    }
+   ],
+   "logFrom": "f313c01b04bc47b705b3c08dc03cafab4de40a7833369ed41182b682317980f7",
+   "inputs": [
+    {
+     "op": "open",
+     "name": "testdata/fuzz/FuzzAlmostEqual",
+     "rel": "internal/misspell/testdata/fuzz/FuzzAlmostEqual",
+     "abs": "/tmp/real/work-go-internal/internal/misspell/testdata/fuzz/FuzzAlmostEqual",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "295b316649ae86dd",
+       "stat": {
+        "exists": true,
+        "size": 40,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.115897006Z",
+        "isDir": false,
+        "contentHash": "295b316649ae86ddefa56eda72f13949"
+       }
+      },
+      {
+       "name": "5bd9cd4e8c887808",
+       "stat": {
+        "exists": true,
+        "size": 49,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.115897006Z",
+        "isDir": false,
+        "contentHash": "5bd9cd4e8c887808a57f5727a2f5d572"
+       }
+      },
+      {
+       "name": "b323cef1fc26e507",
+       "stat": {
+        "exists": true,
+        "size": 62,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.115897006Z",
+        "isDir": false,
+        "contentHash": "b323cef1fc26e50796dd70c0fe843380"
+       }
+      },
+      {
+       "name": "c6edde4256d6f5eb",
+       "stat": {
+        "exists": true,
+        "size": 65,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.115897006Z",
+        "isDir": false,
+        "contentHash": "c6edde4256d6f5eb9af02383bc95f93c"
+       }
+      }
+     ]
+    },
+    {
+     "op": "open",
+     "name": "testdata/fuzz/FuzzAlmostEqual/295b316649ae86dd",
+     "rel": "internal/misspell/testdata/fuzz/FuzzAlmostEqual/295b316649ae86dd",
+     "abs": "/tmp/real/work-go-internal/internal/misspell/testdata/fuzz/FuzzAlmostEqual/295b316649ae86dd",
+     "stat": {
+      "exists": true,
+      "size": 40,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": false,
+      "contentHash": "295b316649ae86ddefa56eda72f13949"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/fuzz/FuzzAlmostEqual/5bd9cd4e8c887808",
+     "rel": "internal/misspell/testdata/fuzz/FuzzAlmostEqual/5bd9cd4e8c887808",
+     "abs": "/tmp/real/work-go-internal/internal/misspell/testdata/fuzz/FuzzAlmostEqual/5bd9cd4e8c887808",
+     "stat": {
+      "exists": true,
+      "size": 49,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": false,
+      "contentHash": "5bd9cd4e8c887808a57f5727a2f5d572"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/fuzz/FuzzAlmostEqual/b323cef1fc26e507",
+     "rel": "internal/misspell/testdata/fuzz/FuzzAlmostEqual/b323cef1fc26e507",
+     "abs": "/tmp/real/work-go-internal/internal/misspell/testdata/fuzz/FuzzAlmostEqual/b323cef1fc26e507",
+     "stat": {
+      "exists": true,
+      "size": 62,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": false,
+      "contentHash": "b323cef1fc26e50796dd70c0fe843380"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/fuzz/FuzzAlmostEqual/c6edde4256d6f5eb",
+     "rel": "internal/misspell/testdata/fuzz/FuzzAlmostEqual/c6edde4256d6f5eb",
+     "abs": "/tmp/real/work-go-internal/internal/misspell/testdata/fuzz/FuzzAlmostEqual/c6edde4256d6f5eb",
+     "stat": {
+      "exists": true,
+      "size": 65,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.115897006Z",
+      "isDir": false,
+      "contentHash": "c6edde4256d6f5eb9af02383bc95f93c"
+     }
+    }
+   ]
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/internal/os/execpath",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/internal/syscall/windows",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/internal/syscall/windows/sysdll",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/lockedfile",
+   "result": "cached",
+   "dir": "/tmp/real/work-go-internal/lockedfile",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "f53f917cdf7c7e90834836167ad31866a16ea50c6a184ede443b783ead27563e",
+     "inputID": "a028db655cde07b78c212dadd5dd2ef39892473fbfbbd08bc71735fe125ebacb",
+     "outcome": "found-inputs"
+    }
+   ],
+   "logFrom": "f53f917cdf7c7e90834836167ad31866a16ea50c6a184ede443b783ead27563e",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "TestSpuriousEDEADLKDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    }
+   ],
+   "outsideInputs": 10
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/lockedfile/internal/filelock",
+   "result": "cached",
+   "dir": "/tmp/real/work-go-internal/lockedfile/internal/filelock",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "74a67524d5f62889e27066146b2e15001bb6342bef9098abcc48c7bac8f42752",
+     "inputID": "d61b5e689f727fa79f3c495a0cb299b41c765555e16b938abdda7f1c9f3f74dd",
+     "outcome": "found-inputs"
+    }
+   ],
+   "logFrom": "74a67524d5f62889e27066146b2e15001bb6342bef9098abcc48c7bac8f42752",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    }
+   ],
+   "outsideInputs": 6
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/modfile",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/module",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/par",
+   "result": "cached",
+   "dir": "/tmp/real/work-go-internal/par",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "97cc105133acbd53b84b6dc9021af5413546b3f826e08a0811c8dad1223347b1",
+     "inputID": "6080eb8f141b5cd02bb423b454bb87dc5628a393e45ed7456d41895390177a36",
+     "outcome": "found-inputs"
+    }
+   ],
+   "logFrom": "97cc105133acbd53b84b6dc9021af5413546b3f826e08a0811c8dad1223347b1"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/renameio",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/robustio",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/semver",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/testenv",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/testscript",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/testscript",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "c36dc6c97124f60c97e9e52d2fcfa4795ad299e79bbf9e81d7c164dd576b38ed",
+     "inputID": "dcd2a2844188d3c9df85de5c7c488e997490bf026866b31d09fe084032fc56cc",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "1c3b195b4ed4bc3e5f1cc6c671938e5f9f2b754d628e53eb9f7ed4e20f7c99e8",
+     "inputID": "dcd2a2844188d3c9df85de5c7c488e997490bf026866b31d09fe084032fc56cc",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "c36dc6c97124f60c97e9e52d2fcfa4795ad299e79bbf9e81d7c164dd576b38ed",
+     "inputID": "266661193d1e1bc552ba90e9412b50789559fb86bf22f2c02bfd883b4156d61e"
+    },
+    {
+     "testID": "1c3b195b4ed4bc3e5f1cc6c671938e5f9f2b754d628e53eb9f7ed4e20f7c99e8",
+     "inputID": "266661193d1e1bc552ba90e9412b50789559fb86bf22f2c02bfd883b4156d61e"
+    }
+   ],
+   "logFrom": "c36dc6c97124f60c97e9e52d2fcfa4795ad299e79bbf9e81d7c164dd576b38ed",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "GOTMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "PATH",
+     "set": true,
+     "valueHash": "b80b97fda4f98607"
+    },
+    {
+     "op": "getenv",
+     "name": "GOCOVERDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GORACE"
+    },
+    {
+     "op": "getenv",
+     "name": "TESTSCRIPT_UPDATE"
+    },
+    {
+     "op": "open",
+     "name": "testdata",
+     "rel": "testscript/testdata",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "big_diff.txt",
+       "stat": {
+        "exists": true,
+        "size": 139935,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "361670a9ed40ec6160e65e363a4b60db"
+       }
+      },
+      {
+       "name": "cmd_stdout_stderr.txt",
+       "stat": {
+        "exists": true,
+        "size": 1399,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "765aacc75ebc0c8b4316458be51f86ee"
+       }
+      },
+      {
+       "name": "cmpenv.txt",
+       "stat": {
+        "exists": true,
+        "size": 59,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "bb3fb905c278d5d01e515071f66702dc"
+       }
+      },
+      {
+       "name": "command.txt",
+       "stat": {
+        "exists": true,
+        "size": 61,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "c0cb44a0c5df3f39b5da35ee44ff5399"
+       }
+      },
+      {
+       "name": "commandstatus.txt",
+       "stat": {
+        "exists": true,
+        "size": 31,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "63ef76a0c6f81019429adc61d4ce8e44"
+       }
+      },
+      {
+       "name": "cond.txt",
+       "stat": {
+        "exists": true,
+        "size": 504,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "317452dcc6b718436a205cac02e4bbb3"
+       }
+      },
+      {
+       "name": "cpstdout.txt",
+       "stat": {
+        "exists": true,
+        "size": 224,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "7085a8fea0c32edede9a182b9940eaed"
+       }
+      },
+      {
+       "name": "custom_cd.txt",
+       "stat": {
+        "exists": true,
+        "size": 120,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "9004f53446f3198e4064730b2e4a5765"
+       }
+      },
+      {
+       "name": "defer.txt",
+       "stat": {
+        "exists": true,
+        "size": 30,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "9b23c52b26ebe7ff9a6098fe437bc969"
+       }
+      },
+      {
+       "name": "evalsymlink.txt",
+       "stat": {
+        "exists": true,
+        "size": 311,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "e86b916e43fc70ef6a2886fce0785294"
+       }
+      },
+      {
+       "name": "exec_path_change.txt",
+       "stat": {
+        "exists": true,
+        "size": 533,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "34f70673e541ccdce7aff14ce2589844"
+       }
+      },
+      {
+       "name": "execguard.txt",
+       "stat": {
+        "exists": true,
+        "size": 100,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "a8f6e9fdd41d80c6a0c89e3674e4218e"
+       }
+      },
+      {
+       "name": "exists.txt",
+       "stat": {
+        "exists": true,
+        "size": 188,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "3930e33f0bac1837a0a99f7e25691fc6"
+       }
+      },
+      {
+       "name": "hello.txt",
+       "stat": {
+        "exists": true,
+        "size": 116,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "544dd9deb414d767e758be876f0ce5cc"
+       }
+      },
+      {
+       "name": "interrupt.txt",
+       "stat": {
+        "exists": true,
+        "size": 97,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "2e691032062ba07e249ee97c00fc035d"
+       }
+      },
+      {
+       "name": "interrupt_implicit.txt",
+       "stat": {
+        "exists": true,
+        "size": 107,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "702e058189865af0562ac1bbff5ea499"
+       }
+      },
+      {
+       "name": "kill.txt",
+       "stat": {
+        "exists": true,
+        "size": 378,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "0452bd37bb63605c2f0847ea6d96a6c0"
+       }
+      },
+      {
+       "name": "kill_unnamed.txt",
+       "stat": {
+        "exists": true,
+        "size": 363,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "e4f0164462306e9e8d5e26f51d0e1a27"
+       }
+      },
+      {
+       "name": "long_diff.txt",
+       "stat": {
+        "exists": true,
+        "size": 654,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "ee4eb8517206f2d7353974d01f9ba216"
+       }
+      },
+      {
+       "name": "nothing",
+       "stat": {
+        "exists": true,
+        "size": 4096,
+        "mode": 2147484141,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": true
+       }
+      },
+      {
+       "name": "nothing.txtar",
+       "stat": {
+        "exists": true,
+        "size": 91,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "daed48cd254cca3763e9a384d5df80e5"
+       }
+      },
+      {
+       "name": "pty.txt",
+       "stat": {
+        "exists": true,
+        "size": 190,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "af05b0476935fb7e7461e7d7ffe0133a"
+       }
+      },
+      {
+       "name": "readfile.txt",
+       "stat": {
+        "exists": true,
+        "size": 145,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "7acd0ab83e6feebea12640876df9dc6b"
+       }
+      },
+      {
+       "name": "regexpquote.txt",
+       "stat": {
+        "exists": true,
+        "size": 65,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "f84cd4508e1783ff84ac7d0aec14229c"
+       }
+      },
+      {
+       "name": "setcmd.txt",
+       "stat": {
+        "exists": true,
+        "size": 500,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "32bc8e3ac4393fa77ddef8661dae242c"
+       }
+      },
+      {
+       "name": "setenv.txt",
+       "stat": {
+        "exists": true,
+        "size": 82,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "3bcb137dc46fc79d16f1f8fb8f1af8c8"
+       }
+      },
+      {
+       "name": "setupfiles.txt",
+       "stat": {
+        "exists": true,
+        "size": 156,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "4cfced1d9b1b1808b5fec9593ff8899f"
+       }
+      },
+      {
+       "name": "stdin.txt",
+       "stat": {
+        "exists": true,
+        "size": 318,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "4fc95e857424f3f451501953f727912e"
+       }
+      },
+      {
+       "name": "testscript_duplicate_name.txt",
+       "stat": {
+        "exists": true,
+        "size": 389,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "a0973cd5a73410bce9b6fdc05530d93f"
+       }
+      },
+      {
+       "name": "testscript_explicit_exec.txt",
+       "stat": {
+        "exists": true,
+        "size": 746,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "2b4a6ca904997179b54b62fa73bc7733"
+       }
+      },
+      {
+       "name": "testscript_explicit_files.txt",
+       "stat": {
+        "exists": true,
+        "size": 696,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "16a0243088bb3fc5cfaea76176b4fc95"
+       }
+      },
+      {
+       "name": "testscript_logging.txt",
+       "stat": {
+        "exists": true,
+        "size": 2378,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "2af20316a4aa405fb9f427de087893ca"
+       }
+      },
+      {
+       "name": "testscript_notfound.txt",
+       "stat": {
+        "exists": true,
+        "size": 407,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "c62501fc4f2a594cc42f3acca86d6074"
+       }
+      },
+      {
+       "name": "testscript_stdout_stderr_error.txt",
+       "stat": {
+        "exists": true,
+        "size": 652,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "5f1c4b9cedeb97b029fe719542275603"
+       }
+      },
+      {
+       "name": "testscript_update_script.txt",
+       "stat": {
+        "exists": true,
+        "size": 479,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "c906b4a5a73808ee9bcd316abb59eec8"
+       }
+      },
+      {
+       "name": "testscript_update_script_actual_is_file.txt",
+       "stat": {
+        "exists": true,
+        "size": 292,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "4ded74ffaff95e32aec51221a89ef922"
+       }
+      },
+      {
+       "name": "testscript_update_script_expected_not_in_archive.txt",
+       "stat": {
+        "exists": true,
+        "size": 323,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "a6dc26f5794551c59af75d1affb5fe20"
+       }
+      },
+      {
+       "name": "testscript_update_script_quote.txt",
+       "stat": {
+        "exists": true,
+        "size": 355,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "70ddcb48eff5b1754f7e264ac3f4cc4c"
+       }
+      },
+      {
+       "name": "testscript_update_script_stderr.txt",
+       "stat": {
+        "exists": true,
+        "size": 320,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "0d29109f28b9bdb1c5c9f76cf8da7fa2"
+       }
+      },
+      {
+       "name": "values.txt",
+       "stat": {
+        "exists": true,
+        "size": 12,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "d2038306e267a10588d3ddeae72cfd1d"
+       }
+      },
+      {
+       "name": "wait.txt",
+       "stat": {
+        "exists": true,
+        "size": 853,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "93b1d07654cfecf7ae1c23bf173546f3"
+       }
+      },
+      {
+       "name": "waitmatch.txt",
+       "stat": {
+        "exists": true,
+        "size": 1655,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "5852df8ac34970777b8c6a9dc8969a74"
+       }
+      }
+     ]
+    },
+    {
+     "op": "open",
+     "name": "testdata/big_diff.txt",
+     "rel": "testscript/testdata/big_diff.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/big_diff.txt",
+     "stat": {
+      "exists": true,
+      "size": 139935,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "361670a9ed40ec6160e65e363a4b60db"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/readfile.txt",
+     "rel": "testscript/testdata/readfile.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/readfile.txt",
+     "stat": {
+      "exists": true,
+      "size": 145,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "7acd0ab83e6feebea12640876df9dc6b"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/execguard.txt",
+     "rel": "testscript/testdata/execguard.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/execguard.txt",
+     "stat": {
+      "exists": true,
+      "size": 100,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "a8f6e9fdd41d80c6a0c89e3674e4218e"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/kill.txt",
+     "rel": "testscript/testdata/kill.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/kill.txt",
+     "stat": {
+      "exists": true,
+      "size": 378,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "0452bd37bb63605c2f0847ea6d96a6c0"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/exec_path_change.txt",
+     "rel": "testscript/testdata/exec_path_change.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/exec_path_change.txt",
+     "stat": {
+      "exists": true,
+      "size": 533,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "34f70673e541ccdce7aff14ce2589844"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/interrupt_implicit.txt",
+     "rel": "testscript/testdata/interrupt_implicit.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/interrupt_implicit.txt",
+     "stat": {
+      "exists": true,
+      "size": 107,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "702e058189865af0562ac1bbff5ea499"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/interrupt.txt",
+     "rel": "testscript/testdata/interrupt.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/interrupt.txt",
+     "stat": {
+      "exists": true,
+      "size": 97,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "2e691032062ba07e249ee97c00fc035d"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/hello.txt",
+     "rel": "testscript/testdata/hello.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/hello.txt",
+     "stat": {
+      "exists": true,
+      "size": 116,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "544dd9deb414d767e758be876f0ce5cc"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/exists.txt",
+     "rel": "testscript/testdata/exists.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/exists.txt",
+     "stat": {
+      "exists": true,
+      "size": 188,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "3930e33f0bac1837a0a99f7e25691fc6"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/nothing.txtar",
+     "rel": "testscript/testdata/nothing.txtar",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/nothing.txtar",
+     "stat": {
+      "exists": true,
+      "size": 91,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "daed48cd254cca3763e9a384d5df80e5"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/pty.txt",
+     "rel": "testscript/testdata/pty.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/pty.txt",
+     "stat": {
+      "exists": true,
+      "size": 190,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "af05b0476935fb7e7461e7d7ffe0133a"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/waitmatch.txt",
+     "rel": "testscript/testdata/waitmatch.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/waitmatch.txt",
+     "stat": {
+      "exists": true,
+      "size": 1655,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "5852df8ac34970777b8c6a9dc8969a74"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_notfound.txt",
+     "rel": "testscript/testdata/testscript_notfound.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_notfound.txt",
+     "stat": {
+      "exists": true,
+      "size": 407,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "c62501fc4f2a594cc42f3acca86d6074"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/wait.txt",
+     "rel": "testscript/testdata/wait.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/wait.txt",
+     "stat": {
+      "exists": true,
+      "size": 853,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "93b1d07654cfecf7ae1c23bf173546f3"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/values.txt",
+     "rel": "testscript/testdata/values.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/values.txt",
+     "stat": {
+      "exists": true,
+      "size": 12,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "d2038306e267a10588d3ddeae72cfd1d"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_update_script_stderr.txt",
+     "rel": "testscript/testdata/testscript_update_script_stderr.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_update_script_stderr.txt",
+     "stat": {
+      "exists": true,
+      "size": 320,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "0d29109f28b9bdb1c5c9f76cf8da7fa2"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_update_script_quote.txt",
+     "rel": "testscript/testdata/testscript_update_script_quote.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_update_script_quote.txt",
+     "stat": {
+      "exists": true,
+      "size": 355,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "70ddcb48eff5b1754f7e264ac3f4cc4c"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_update_script_expected_not_in_archive.txt",
+     "rel": "testscript/testdata/testscript_update_script_expected_not_in_archive.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_update_script_expected_not_in_archive.txt",
+     "stat": {
+      "exists": true,
+      "size": 323,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "a6dc26f5794551c59af75d1affb5fe20"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_update_script_actual_is_file.txt",
+     "rel": "testscript/testdata/testscript_update_script_actual_is_file.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_update_script_actual_is_file.txt",
+     "stat": {
+      "exists": true,
+      "size": 292,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "4ded74ffaff95e32aec51221a89ef922"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_update_script.txt",
+     "rel": "testscript/testdata/testscript_update_script.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_update_script.txt",
+     "stat": {
+      "exists": true,
+      "size": 479,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "c906b4a5a73808ee9bcd316abb59eec8"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_stdout_stderr_error.txt",
+     "rel": "testscript/testdata/testscript_stdout_stderr_error.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_stdout_stderr_error.txt",
+     "stat": {
+      "exists": true,
+      "size": 652,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "5f1c4b9cedeb97b029fe719542275603"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/long_diff.txt",
+     "rel": "testscript/testdata/long_diff.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/long_diff.txt",
+     "stat": {
+      "exists": true,
+      "size": 654,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "ee4eb8517206f2d7353974d01f9ba216"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/stdin.txt",
+     "rel": "testscript/testdata/stdin.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/stdin.txt",
+     "stat": {
+      "exists": true,
+      "size": 318,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "4fc95e857424f3f451501953f727912e"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_logging.txt",
+     "rel": "testscript/testdata/testscript_logging.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_logging.txt",
+     "stat": {
+      "exists": true,
+      "size": 2378,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "2af20316a4aa405fb9f427de087893ca"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_explicit_files.txt",
+     "rel": "testscript/testdata/testscript_explicit_files.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_explicit_files.txt",
+     "stat": {
+      "exists": true,
+      "size": 696,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "16a0243088bb3fc5cfaea76176b4fc95"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_explicit_exec.txt",
+     "rel": "testscript/testdata/testscript_explicit_exec.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_explicit_exec.txt",
+     "stat": {
+      "exists": true,
+      "size": 746,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "2b4a6ca904997179b54b62fa73bc7733"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/testscript_duplicate_name.txt",
+     "rel": "testscript/testdata/testscript_duplicate_name.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/testscript_duplicate_name.txt",
+     "stat": {
+      "exists": true,
+      "size": 389,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "a0973cd5a73410bce9b6fdc05530d93f"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/cond.txt",
+     "rel": "testscript/testdata/cond.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/cond.txt",
+     "stat": {
+      "exists": true,
+      "size": 504,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "317452dcc6b718436a205cac02e4bbb3"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/evalsymlink.txt",
+     "rel": "testscript/testdata/evalsymlink.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/evalsymlink.txt",
+     "stat": {
+      "exists": true,
+      "size": 311,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "e86b916e43fc70ef6a2886fce0785294"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/defer.txt",
+     "rel": "testscript/testdata/defer.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/defer.txt",
+     "stat": {
+      "exists": true,
+      "size": 30,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "9b23c52b26ebe7ff9a6098fe437bc969"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/custom_cd.txt",
+     "rel": "testscript/testdata/custom_cd.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/custom_cd.txt",
+     "stat": {
+      "exists": true,
+      "size": 120,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "9004f53446f3198e4064730b2e4a5765"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/cpstdout.txt",
+     "rel": "testscript/testdata/cpstdout.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/cpstdout.txt",
+     "stat": {
+      "exists": true,
+      "size": 224,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "7085a8fea0c32edede9a182b9940eaed"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/kill_unnamed.txt",
+     "rel": "testscript/testdata/kill_unnamed.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/kill_unnamed.txt",
+     "stat": {
+      "exists": true,
+      "size": 363,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "e4f0164462306e9e8d5e26f51d0e1a27"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/setenv.txt",
+     "rel": "testscript/testdata/setenv.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/setenv.txt",
+     "stat": {
+      "exists": true,
+      "size": 82,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "3bcb137dc46fc79d16f1f8fb8f1af8c8"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/setupfiles.txt",
+     "rel": "testscript/testdata/setupfiles.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/setupfiles.txt",
+     "stat": {
+      "exists": true,
+      "size": 156,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "4cfced1d9b1b1808b5fec9593ff8899f"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/setcmd.txt",
+     "rel": "testscript/testdata/setcmd.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/setcmd.txt",
+     "stat": {
+      "exists": true,
+      "size": 500,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "32bc8e3ac4393fa77ddef8661dae242c"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/regexpquote.txt",
+     "rel": "testscript/testdata/regexpquote.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/regexpquote.txt",
+     "stat": {
+      "exists": true,
+      "size": 65,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "f84cd4508e1783ff84ac7d0aec14229c"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/command.txt",
+     "rel": "testscript/testdata/command.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/command.txt",
+     "stat": {
+      "exists": true,
+      "size": 61,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "c0cb44a0c5df3f39b5da35ee44ff5399"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/commandstatus.txt",
+     "rel": "testscript/testdata/commandstatus.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/commandstatus.txt",
+     "stat": {
+      "exists": true,
+      "size": 31,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "63ef76a0c6f81019429adc61d4ce8e44"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/cmpenv.txt",
+     "rel": "testscript/testdata/cmpenv.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/cmpenv.txt",
+     "stat": {
+      "exists": true,
+      "size": 59,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "bb3fb905c278d5d01e515071f66702dc"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/cmd_stdout_stderr.txt",
+     "rel": "testscript/testdata/cmd_stdout_stderr.txt",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/cmd_stdout_stderr.txt",
+     "stat": {
+      "exists": true,
+      "size": 1399,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "765aacc75ebc0c8b4316458be51f86ee"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/nothing",
+     "rel": "testscript/testdata/nothing",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/nothing",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "nothing.txtar",
+       "stat": {
+        "exists": true,
+        "size": 236,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.119897006Z",
+        "isDir": false,
+        "contentHash": "b943e5539402113bc4c202a614130235"
+       }
+      }
+     ]
+    },
+    {
+     "op": "open",
+     "name": "testdata/nothing/nothing.txtar",
+     "rel": "testscript/testdata/nothing/nothing.txtar",
+     "abs": "/tmp/real/work-go-internal/testscript/testdata/nothing/nothing.txtar",
+     "stat": {
+      "exists": true,
+      "size": 236,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.119897006Z",
+      "isDir": false,
+      "contentHash": "b943e5539402113bc4c202a614130235"
+     }
+    },
+    {
+     "op": "open",
+     "name": "thiswillnevermatch",
+     "rel": "testscript/thiswillnevermatch",
+     "abs": "/tmp/real/work-go-internal/testscript/thiswillnevermatch",
+     "stat": {
+      "exists": false,
+      "err": "does not exist",
+      "size": 0,
+      "mode": 0,
+      "modTime": "0001-01-01T00:00:00Z",
+      "isDir": false
+     }
+    }
+   ],
+   "outsideInputs": 869
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/testscript/internal/pty",
+   "result": "no-test-files"
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/testscript/plugin",
+   "result": "ran",
+   "dir": "/tmp/real/work-go-internal/testscript/plugin",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "8b1972653f17b32d96a22d5f0a7762fa3b2549b7606f1e1c6c32fc7f96870a0d",
+     "inputID": "5478037398e659943c4c24e2d79093b212c98dc9761704086f430106fb4462b7",
+     "outcome": "no-output"
+    },
+    {
+     "testID": "3808d32c97c286bb93c1a492530fa80b357f821d77e384f222c414e7de8e86e1",
+     "inputID": "5478037398e659943c4c24e2d79093b212c98dc9761704086f430106fb4462b7",
+     "outcome": "no-output"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "8b1972653f17b32d96a22d5f0a7762fa3b2549b7606f1e1c6c32fc7f96870a0d",
+     "inputID": "5478037398e659943c4c24e2d79093b212c98dc9761704086f430106fb4462b7"
+    },
+    {
+     "testID": "3808d32c97c286bb93c1a492530fa80b357f821d77e384f222c414e7de8e86e1",
+     "inputID": "5478037398e659943c4c24e2d79093b212c98dc9761704086f430106fb4462b7"
+    }
+   ],
+   "logFrom": "8b1972653f17b32d96a22d5f0a7762fa3b2549b7606f1e1c6c32fc7f96870a0d",
+   "inputs": [
+    {
+     "op": "open",
+     "name": "testdata",
+     "rel": "testscript/plugin/testdata",
+     "abs": "/tmp/real/work-go-internal/testscript/plugin/testdata",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "demo.txtar",
+       "stat": {
+        "exists": true,
+        "size": 1298,
+        "mode": 420,
+        "modTime": "2026-12-17T12:49:18.118897006Z",
+        "isDir": false,
+        "contentHash": "fd02a0bf8fb5c3e3d615e68de712409b"
+       }
+      }
+     ]
+    },
+    {
+     "op": "getenv",
+     "name": "GOTMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "PATH",
+     "set": true,
+     "valueHash": "b80b97fda4f98607"
+    },
+    {
+     "op": "getenv",
+     "name": "GOCOVERDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "GORACE"
+    },
+    {
+     "op": "open",
+     "name": "testdata/demo.txtar",
+     "rel": "testscript/plugin/testdata/demo.txtar",
+     "abs": "/tmp/real/work-go-internal/testscript/plugin/testdata/demo.txtar",
+     "stat": {
+      "exists": true,
+      "size": 1298,
+      "mode": 420,
+      "modTime": "2026-12-17T12:49:18.118897006Z",
+      "isDir": false,
+      "contentHash": "fd02a0bf8fb5c3e3d615e68de712409b"
+     }
+    }
+   ],
+   "outsideInputs": 17
+  },
+  {
+   "importPath": "github.com/rogpeppe/go-internal/txtar",
+   "result": "cached",
+   "dir": "/tmp/real/work-go-internal/txtar",
+   "root": "/tmp/real/work-go-internal",
+   "lookups": [
+    {
+     "testID": "78f0cb777e0889c99a1621926aa40837cd4fd02ebf70a14253429caae9e1aba4",
+     "inputID": "9d7210c3be1c6d0d320cf873d68fa554a2218620dfc4b499a1bd144473fd560a",
+     "outcome": "found-inputs"
+    }
+   ],
+   "logFrom": "78f0cb777e0889c99a1621926aa40837cd4fd02ebf70a14253429caae9e1aba4",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "GOTMPDIR"
+    },
+    {
+     "op": "getenv",
+     "name": "TMPDIR"
+    }
+   ],
+   "outsideInputs": 3
+  }
+ ],
+ "complete": true
+}

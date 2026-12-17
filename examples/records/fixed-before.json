@@ -1,0 +1,244 @@
+{
+ "format": "whyreran-record",
+ "version": 1,
+ "tool": "whyreran 0.1.0",
+ "command": [
+  "go",
+  "test",
+  "./..."
+ ],
+ "dir": "/tmp/whyreran-demo/work",
+ "goVersion": "go1.27.4",
+ "goos": "linux",
+ "goarch": "arm64",
+ "start": "2026-12-17T12:49:53.5857033Z",
+ "end": "2026-12-17T12:49:57.158076552Z",
+ "exitCode": 0,
+ "godebugHash": "d58218c325b9d8ae",
+ "testLogs": "read",
+ "packages": [
+  {
+   "importPath": "example.com/invoices/money",
+   "result": "ran",
+   "dir": "/tmp/whyreran-demo/work/money",
+   "root": "/tmp/whyreran-demo/work",
+   "lookups": [
+    {
+     "testID": "824c59dcbc078ef5fffd64b2e3e808126fb2fa963f0eed8ec0fff9f4b7d7f788",
+     "outcome": "no-input-list"
+    },
+    {
+     "testID": "4cc0ab0dc67889862e839e7d6cf19bcbb153098ec554aa410bb5256bda959c2d",
+     "outcome": "no-input-list"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "824c59dcbc078ef5fffd64b2e3e808126fb2fa963f0eed8ec0fff9f4b7d7f788",
+     "inputID": "6080eb8f141b5cd02bb423b454bb87dc5628a393e45ed7456d41895390177a36"
+    },
+    {
+     "testID": "4cc0ab0dc67889862e839e7d6cf19bcbb153098ec554aa410bb5256bda959c2d",
+     "inputID": "6080eb8f141b5cd02bb423b454bb87dc5628a393e45ed7456d41895390177a36"
+    }
+   ],
+   "logFrom": "824c59dcbc078ef5fffd64b2e3e808126fb2fa963f0eed8ec0fff9f4b7d7f788"
+  },
+  {
+   "importPath": "example.com/invoices/parse",
+   "result": "ran",
+   "dir": "/tmp/whyreran-demo/work/parse",
+   "root": "/tmp/whyreran-demo/work",
+   "lookups": [
+    {
+     "testID": "9685b32a764113ce9d3a2c3c30c2389bcf990ab4c39ccff6f1205add1fa57fae",
+     "outcome": "no-input-list"
+    },
+    {
+     "testID": "25c7f5bdc7950b88e2b21b615e081c29b92a5f3eab19eb9fcf59462a64ed6304",
+     "outcome": "no-input-list"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "9685b32a764113ce9d3a2c3c30c2389bcf990ab4c39ccff6f1205add1fa57fae",
+     "inputID": "a93a9edd4830cda925e89c21aec6d7d5058ffa399716022fd1036f67afbe5f21"
+    },
+    {
+     "testID": "25c7f5bdc7950b88e2b21b615e081c29b92a5f3eab19eb9fcf59462a64ed6304",
+     "inputID": "a93a9edd4830cda925e89c21aec6d7d5058ffa399716022fd1036f67afbe5f21"
+    }
+   ],
+   "logFrom": "9685b32a764113ce9d3a2c3c30c2389bcf990ab4c39ccff6f1205add1fa57fae",
+   "inputs": [
+    {
+     "op": "open",
+     "name": "testdata/cases",
+     "rel": "parse/testdata/cases",
+     "abs": "/tmp/whyreran-demo/work/parse/testdata/cases",
+     "stat": {
+      "exists": true,
+      "size": 4096,
+      "mode": 2147484141,
+      "modTime": "2026-12-01T09:00:00Z",
+      "isDir": true
+     },
+     "entries": [
+      {
+       "name": "one-decimal.txt",
+       "stat": {
+        "exists": true,
+        "size": 16,
+        "mode": 420,
+        "modTime": "2026-12-01T09:00:00Z",
+        "isDir": false,
+        "contentHash": "a5c99224fedbbe9c13d71377e3c36935"
+       }
+      },
+      {
+       "name": "whole.txt",
+       "stat": {
+        "exists": true,
+        "size": 19,
+        "mode": 420,
+        "modTime": "2026-12-01T09:00:00Z",
+        "isDir": false,
+        "contentHash": "82461040613f15b1557b9abc82812780"
+       }
+      }
+     ]
+    },
+    {
+     "op": "open",
+     "name": "testdata/cases/one-decimal.txt",
+     "rel": "parse/testdata/cases/one-decimal.txt",
+     "abs": "/tmp/whyreran-demo/work/parse/testdata/cases/one-decimal.txt",
+     "stat": {
+      "exists": true,
+      "size": 16,
+      "mode": 420,
+      "modTime": "2026-12-01T09:00:00Z",
+      "isDir": false,
+      "contentHash": "a5c99224fedbbe9c13d71377e3c36935"
+     }
+    },
+    {
+     "op": "open",
+     "name": "testdata/cases/whole.txt",
+     "rel": "parse/testdata/cases/whole.txt",
+     "abs": "/tmp/whyreran-demo/work/parse/testdata/cases/whole.txt",
+     "stat": {
+      "exists": true,
+      "size": 19,
+      "mode": 420,
+      "modTime": "2026-12-01T09:00:00Z",
+      "isDir": false,
+      "contentHash": "82461040613f15b1557b9abc82812780"
+     }
+    }
+   ]
+  },
+  {
+   "importPath": "example.com/invoices/render",
+   "result": "ran",
+   "dir": "/tmp/whyreran-demo/work/render",
+   "root": "/tmp/whyreran-demo/work",
+   "lookups": [
+    {
+     "testID": "42c92e5c8a60d5e3f5fe8e22d42f9a75768644fd0075e19894636f01e444cf89",
+     "outcome": "no-input-list"
+    },
+    {
+     "testID": "760a5b5dc2c3c0bb0845ea386b96df71ffd156cba1356c64de3205fdee9ea7d5",
+     "outcome": "no-input-list"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "42c92e5c8a60d5e3f5fe8e22d42f9a75768644fd0075e19894636f01e444cf89",
+     "inputID": "b8989a74ac68fe77794409fe8f243d3fefb94ded39cdd74f64e208487640b116"
+    },
+    {
+     "testID": "760a5b5dc2c3c0bb0845ea386b96df71ffd156cba1356c64de3205fdee9ea7d5",
+     "inputID": "b8989a74ac68fe77794409fe8f243d3fefb94ded39cdd74f64e208487640b116"
+    }
+   ],
+   "logFrom": "42c92e5c8a60d5e3f5fe8e22d42f9a75768644fd0075e19894636f01e444cf89",
+   "inputs": [
+    {
+     "op": "open",
+     "name": "testdata/invoice.golden",
+     "rel": "render/testdata/invoice.golden",
+     "abs": "/tmp/whyreran-demo/work/render/testdata/invoice.golden",
+     "stat": {
+      "exists": true,
+      "size": 60,
+      "mode": 420,
+      "modTime": "2026-12-01T09:00:00Z",
+      "isDir": false,
+      "contentHash": "fef5ba617c70ff71c290ca88bed74783"
+     }
+    }
+   ]
+  },
+  {
+   "importPath": "example.com/invoices/report",
+   "result": "ran",
+   "dir": "/tmp/whyreran-demo/work/report",
+   "root": "/tmp/whyreran-demo/work",
+   "lookups": [
+    {
+     "testID": "b5dc95673fe5187b121e4b11924fb784bbe93c647012117ef7574646cb952bc0",
+     "outcome": "no-input-list"
+    },
+    {
+     "testID": "2e9f9d9f99a061deb6449068fd26637047b99954b8edcd0011d45d5a0d220da9",
+     "outcome": "no-input-list"
+    }
+   ],
+   "tooNew": [
+    "/tmp/whyreran-demo/work/report/testdata/out.csv"
+   ],
+   "writtenDuringRun": [
+    "/tmp/whyreran-demo/work/report/testdata/out.csv"
+   ],
+   "logError": "no test log: the go command didn't store a result for this package"
+  },
+  {
+   "importPath": "example.com/invoices/stamp",
+   "result": "ran",
+   "dir": "/tmp/whyreran-demo/work/stamp",
+   "root": "/tmp/whyreran-demo/work",
+   "lookups": [
+    {
+     "testID": "c033dfaf5bcb8b71af5de5b7f8b5240de7d75f99c40c11bdb9069a5152aa0e35",
+     "outcome": "no-input-list"
+    },
+    {
+     "testID": "1c6dcdc1b260bf0984838ab86dc81411e1be32ef568fb071fd44b40c7809dce7",
+     "outcome": "no-input-list"
+    }
+   ],
+   "saved": [
+    {
+     "testID": "c033dfaf5bcb8b71af5de5b7f8b5240de7d75f99c40c11bdb9069a5152aa0e35",
+     "inputID": "a6921fc43fbb4fbda71153dbb3735da6932117398a7665bdc25155715577225e"
+    },
+    {
+     "testID": "1c6dcdc1b260bf0984838ab86dc81411e1be32ef568fb071fd44b40c7809dce7",
+     "inputID": "a6921fc43fbb4fbda71153dbb3735da6932117398a7665bdc25155715577225e"
+    }
+   ],
+   "logFrom": "c033dfaf5bcb8b71af5de5b7f8b5240de7d75f99c40c11bdb9069a5152aa0e35",
+   "inputs": [
+    {
+     "op": "getenv",
+     "name": "GITHUB_SHA",
+     "set": true,
+     "valueHash": "b9db860bc15ffd96"
+    }
+   ]
+  }
+ ],
+ "complete": true
+}

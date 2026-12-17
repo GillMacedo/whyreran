@@ -1,0 +1,3 @@
+FAIL	example.com/m/broken [build failed]
+ok  	example.com/m/ok	(cached)
+FAIL

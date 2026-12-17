@@ -1,0 +1,13 @@
+{
+  "name": "whyreran",
+  "version": "0.1.0",
+  "description": "Explain why go test ran a package's tests again instead of printing (cached): records go test runs with the go command's own test logs, compares two runs, and names the changed input, such as testdata modification times after a fresh clone, GITHUB_SHA, -count=1 or a cache that wasn't restored.",
+  "author": {
+    "name": "Giulliano Macedo",
+    "url": "https://github.com/GillMacedo"
+  },
+  "homepage": "https://github.com/GillMacedo/whyreran",
+  "repository": "https://github.com/GillMacedo/whyreran",
+  "license": "MIT",
+  "keywords": ["go", "golang", "go-test", "testing", "test-cache", "gocache", "ci", "github-actions"]
+}

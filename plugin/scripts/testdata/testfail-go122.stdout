@@ -1,0 +1,6 @@
+ok  	example.com/m/ok	(cached)
+--- FAIL: TestFail (0.00s)
+    f_test.go:5: broken on purpose
+FAIL
+FAIL	example.com/m/failing	0.001s
+FAIL

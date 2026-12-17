@@ -1,0 +1,14 @@
+{
+  "name": "whyreran-marketplace",
+  "description": "Marketplace for whyreran, which explains why go test ran your tests again instead of printing (cached)",
+  "owner": {
+    "name": "Giulliano Macedo"
+  },
+  "plugins": [
+    {
+      "name": "whyreran",
+      "source": "./plugin",
+      "description": "Explain why go test ran a package's tests again instead of printing (cached), and which packages will run again after a fresh clone."
+    }
+  ]
+}

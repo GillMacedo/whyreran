@@ -1,0 +1,7 @@
+testcache: example.com/m/ok: test ID 2d6d7478535f462d5350504c6664365869625f75 => 2641aeec1a1a8a8a4a1d018cf55c34c40f0bde21f7dbc4257a47c89de00185b9
+testcache: example.com/m/ok: test ID 2641aeec1a1a8a8a4a1d018cf55c34c40f0bde21f7dbc4257a47c89de00185b9 => input ID f01d10700afdba7945a38eaa7aa375eb1ea59b1c0f2b71389318964715c21b4d => f4b0ed39e42f25a8da51c4773c6c2929a3c6408630909a249e31989f33499dcd
+testcache: example.com/m/writes: test ID 4d5f734d73375339564674486175707438566b42 => 21e5ef4ef3a55a57b865912902fb16c1c9e5c0683895045411882bcdce487749
+testcache: example.com/m/writes: input list not found: cache entry not found: open /tmp/capture/gocache/21/21e5ef4ef3a55a57b865912902fb16c1c9e5c0683895045411882bcdce487749-a: no such file or directory
+testcache: example.com/m/writes: test ID 58757a7050704152685a326f5f4e536841334669 => 200383b4c70ce9697134523901c5ddcefccf5d6f41209f7daf22eba4366a88f6
+testcache: example.com/m/writes: input list not found: cache entry not found: open /tmp/capture/gocache/20/200383b4c70ce9697134523901c5ddcefccf5d6f41209f7daf22eba4366a88f6-a: no such file or directory
+testcache: example.com/m/writes: input file /tmp/capture/m/writes/testdata/out.txt: file used as input is too new
